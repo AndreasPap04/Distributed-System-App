@@ -107,15 +107,15 @@ Open a separate terminal (Command Prompt / PowerShell / Terminal) in the project
 ```bash
 java -cp .\out com.example.efood.master.MasterServer 3
 ```
-The argument `3` specifies the **number of workers** expected by the Master Server.
+The argument `3` specifies the **number of primary workers** expected by the Master Server.
 
 ### 2. Worker Servers
-Start the worker nodes in separate terminals, passing each worker's port as an argument:
+Start the worker nodes in separate terminals, passing each worker's port as an argument (the first three act as the primary workers and the fourth as the replica):
 ```bash
 java -cp .\out com.example.efood.worker.WorkerServer 9001
 java -cp .\out com.example.efood.worker.WorkerServer 9002
 java -cp .\out com.example.efood.worker.WorkerServer 9003
-java -cp .\out com.example.efood.worker.WorkerServer 9004
+java -cp .\out com.example.efood.worker.WorkerServer 9004   # Replica worker
 ```
 
 ### 3. Reducer Server
