@@ -49,7 +49,7 @@ efood/
 
 ## Prerequisites
 
-- **Java Development Kit (JDK)** *(TODO: specify the version you used, e.g., JDK 17+)*
+- **Java Development Kit (JDK) 21** (tested with `21.0.7`)
 - No external build tool (Maven/Gradle) is required; the project compiles directly with `javac`.
 
 ---
@@ -107,7 +107,7 @@ Open a separate terminal (Command Prompt / PowerShell / Terminal) in the project
 ```bash
 java -cp .\out com.example.efood.master.MasterServer 3
 ```
-*(TODO: clarify what the argument `3` represents, e.g., number of workers or replication factor.)*
+The argument `3` specifies the **number of workers** expected by the Master Server.
 
 ### 2. Worker Servers
 Start the worker nodes in separate terminals, passing each worker's port as an argument:
